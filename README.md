@@ -1,14 +1,17 @@
-### Hi, I'm a student who likes building things people can actually use.
+### Hi, I'm Aarush Gupta
 
-Mostly that means browser games, Mac tools and AI projects that run on your own device. I also write robot code for FRC.
+I'm a high school student in Richmond, VA, building AI that runs on your own device and testing whether it works. I want to take that into biomedical AI, cybersecurity and AI safety, and quantum and scientific computing.
 
-**Things I'd show you first**
+**Featured projects**
 
-- **[Pixel Pioneers Arcade](https://github.com/guptaaarush2018-prog/Pixel-Pioneers-Arcade)**: more than 80 free browser games with live multiplayer, built with friends. [Play it](https://guptaaarush2018-prog.github.io/Pixel-Pioneers-Arcade/)
-- **[Can I Afford to Switch?](https://github.com/guptaaarush2018-prog/Presidential27)**: helps customer service workers plan a career change before AI forces one. [Try it](https://guptaaarush2018-prog.github.io/Presidential27/)
-- **[relay](https://github.com/guptaaarush2018-prog/claude-relay)**: a Claude Code plugin that keeps long sessions from eating your usage limit
-- **[Wattson](https://github.com/guptaaarush2018-prog/804-Hacks)**: reads your utility bills on your own computer and finds the fixes worth doing. Made at a hackathon. [See the demo](https://guptaaarush2018-prog.github.io/804-Hacks/)
-- **[AI Camera](https://github.com/guptaaarush2018-prog/AI-camera)**: a Raspberry Pi that watches an intersection and measures the queue in each lane
-- **[mac-tools](https://github.com/guptaaarush2018-prog/mac-tools)**: small Mac utilities for slowing down greedy apps, recording macros and custom shortcuts
+| Project | Problem | Tech | Result | Demo |
+|---|---|---|---|---|
+| [AI Camera](https://github.com/guptaaarush2018-prog/AI-camera) | Traffic lights hold a green for empty roads | Python, Raspberry Pi 5, Hailo-8L | Counts the queue in each lane; no field results yet | [Demo](https://guptaaarush2018-prog.github.io/AI-camera/) |
+| [Wingman](https://github.com/guptaaarush2018-prog/Wingman) | AI controlling a Mac can be tricked by text on the screen | Swift, macOS Accessibility | Fixed-rule safety gate, 40 tests covering 99 cases | |
+| [Can I Afford to Switch?](https://github.com/guptaaarush2018-prog/Presidential27) | Customer service workers need a plan before AI forces a career change | JavaScript, in-browser embeddings | Intended career in the top three for 22 of 22 test descriptions | [Demo](https://guptaaarush2018-prog.github.io/Presidential27/) |
+| [Wattson](https://github.com/guptaaarush2018-prog/804-Hacks) | Few people read the numbers on their energy bill | JavaScript, local vision model | Read 36 of 37 key fields across 9 documents | [Demo](https://guptaaarush2018-prog.github.io/804-Hacks/) |
+| [relay](https://github.com/guptaaarush2018-prog/claude-relay) | Long Claude Code sessions eat the usage limit | Claude Code plugin | 19 to 30% lower usage, simulated on five weeks of my own logs | |
 
-I mostly work in JavaScript, Python, Java and Swift.
+**Also:** [mac-tools](https://github.com/guptaaarush2018-prog/mac-tools), [Pixel Pioneers Arcade](https://guptaaarush2018-prog.github.io/Pixel-Pioneers-Arcade/) (80+ free browser games, made with friends) and [FRC robot code](https://github.com/guptaaarush2018-prog/frc-2026-robot-java).
+
+**Skills:** Python, Swift, JavaScript, Java, macOS and Raspberry Pi
